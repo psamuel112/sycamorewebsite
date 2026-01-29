@@ -10,17 +10,17 @@
       <About />
     </section>
 
-    <section id="Benefit">
+    <!-- <section id="Benefit">
       <Benefit />
-    </section>
+    </section> -->
 
     <section id="Building">
       <Building />
     </section>
 
-    <section id="Metrics">
+    <!-- <section id="Metrics">
       <Metrics />
-    </section>
+    </section> -->
 
     <section id="ChooseUs">
       <ChooseUs />
@@ -30,9 +30,9 @@
       <Testimonials />
     </section>
 
-    <section id="Blog">
+    <!-- <section id="Blog">
       <Blog />
-    </section>
+    </section> -->
 
     <Footer />
   </div>

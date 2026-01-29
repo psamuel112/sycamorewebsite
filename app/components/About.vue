@@ -24,7 +24,9 @@
 <script setup lang="ts">
 import { ref, onMounted, defineComponent } from 'vue'
 import BenefitCard from './AboutCard.vue'
-
+import About1 from '../assets/svg/about1.svg'
+import About2 from '../assets/svg/about2.svg'
+import About3 from '../assets/svg/about3.svg'
 const container = ref<HTMLElement | null>(null)
 
 onMounted(() => {
@@ -82,21 +84,21 @@ const cards: Card[] = [
     title: 'Used advanced technologies',
     description:
       'I must explain to you how all this mistaken. Idea of main denouncing pleasure and praising pain was born',
-    icon: CpuIcon,
+    icon: About1,
     variant: 'default'
   },
   {
     title: 'Clean design & Typography',
     description:
       'I must explain to you how all this mistaken. Idea of main denouncing pleasure and praising pain was born',
-    icon: PenToolIcon,
+    icon: About2,
     variant: 'default'
   },
   {
     title: 'Best customer support',
     description:
       'I must explain to you how all this mistaken. Idea of main denouncing pleasure and praising pain was born',
-    icon: BookmarkIcon,
+    icon: About3,
     variant: 'default'
   }
 ]
