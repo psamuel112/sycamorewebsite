@@ -15,6 +15,7 @@
         <div class="relative">
           <div class="overflow-hidden rounded-3xl bg-gray-100 aspect-square">
             <img 
+            loading="lazy"
               :src="features[activeFeature]?.image" 
               :alt="features[activeFeature]?.title"
               class="w-full h-full object-cover transition-opacity duration-500"

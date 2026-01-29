@@ -19,6 +19,7 @@
               <div class="w-80 h-96 rounded-[3rem]  overflow-hidden relative">    
                 <transition name="fade-slide" mode="out-in">
                   <img 
+                  loading="lazy"
                     :key="currentTestimonial"
                     :src="testimonials[currentTestimonial].image" 
                     :alt="testimonials[currentTestimonial].name"

@@ -56,6 +56,7 @@
           <div class="relative w-full max-w-md">
             <div class="relative rounded-3xl overflow-hidden bg-slate-800 shadow-2xl">
               <img
+              loading="lazy"
                 src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop"
                 alt="Team meeting"
                 class="w-full md:h-[400px] h-full object-cover aspect-video"

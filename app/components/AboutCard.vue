@@ -6,6 +6,7 @@
     <div class="mb-8">
       <div class="w-12 h-12 rounded-lg bg- flex items-center justify-center">
         <img
+        loading="lazy"
          :src="icon"
           class="w-12 h-12 text-gray-700 group-hover:text-white transition-colors duration-300"
         />

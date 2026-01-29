@@ -49,4 +49,8 @@ import ChooseUs from '~/components/Choose.vue';
 import Testimonials from '~/components/Testimonials.vue';
 import Blog from '~/components/Blog.vue';
 import Footer from '~/components/Footer.vue';
+useHead({
+  title: 'staco online',
+})
+
 </script>
